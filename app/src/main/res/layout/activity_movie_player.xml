@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/moviePlayerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/playerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        app:use_controller="true"
+        app:resize_mode="fit"
+        app:surface_type="texture_view"
+        app:show_buffering="when_playing" />
+
+    <ProgressBar
+        android:id="@+id/videoLoading"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/btnCloseMovie"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_gravity="start|top"
+        android:layout_margin="18dp"
+        android:padding="10dp"
+        android:background="#66000000"
+        android:src="@drawable/ic_arrow_back"
+        android:contentDescription="Close"
+        app:tint="#FFFFFF" />
+
+    <ImageView
+        android:id="@+id/btnFullScreen"
+        android:layout_width="46dp"
+        android:layout_height="46dp"
+        android:layout_gravity="end|top"
+        android:layout_margin="18dp"
+        android:padding="10dp"
+        android:background="#66000000"
+        android:src="@android:drawable/ic_menu_crop"
+        android:contentDescription="Full screen"
+        app:tint="#FFFFFF" />
+
+</FrameLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Dark grey background for the card -->
+    <solid android:color="#121212" />
+
+    <!-- Rounded corners as seen in the design -->
+    <corners android:radius="16dp" />
+
+    <!-- Optional: Very subtle border to define the card edge -->
+    <stroke
+        android:width="1dp"
+        android:color="#1E1E1E" />
+</shape>

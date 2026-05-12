@@ -1,0 +1,20 @@
+<resources>
+
+    <style name="Theme.Track" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+    </style>
+
+    <style name="Theme.Track.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#000000</item>
+
+        <!-- Use transparent/empty icon so Android circle does not cover your logo -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/track_logo_transparent</item>
+
+        <item name="postSplashScreenTheme">@style/Theme.Track</item>
+    </style>
+
+</resources>
